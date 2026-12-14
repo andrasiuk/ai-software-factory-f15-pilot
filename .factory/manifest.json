@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "factory_version": "1.0.0-pre.5",
+  "roles": [
+    "project-manager",
+    "business-analyst",
+    "tech-lead",
+    "fullstack-developer",
+    "code-reviewer",
+    "qa-engineer"
+  ],
+  "files": {
+    ".factory/prompts/contract.md": "9926358db2ed7c3c6418b697aa1d9b5f542547856ea53cf8347a183bb5d54700",
+    ".factory/prompts/project-manager.md": "479cebf10eae9f138f4aed9337d49c4e71f2c48a7a6b412d449353b41d802dc0",
+    ".agents/skills/factory-project-manager/SKILL.md": "bbbc653cc065aa000d58ddd3fea6938f269be51dad1a2a59455a304339f8ee3d",
+    ".factory/prompts/business-analyst.md": "caa51298e56851d0beb7638ae9ad816824fbc789fcfcf9d621159dd12194df9c",
+    ".agents/skills/factory-business-analyst/SKILL.md": "8754ebe9cae5eab2daf85dafaafcef6654fde69d6a461135874af6e4df7e5091",
+    ".factory/prompts/tech-lead.md": "c2669145658256ad58168ba173034b16739506148b476bdb1367a147a5ab9f2c",
+    ".agents/skills/factory-tech-lead/SKILL.md": "5c34f2fa98063049fd6bae7dd0dac01da26407afe33731b66f922753f9e92a2d",
+    ".factory/prompts/fullstack-developer.md": "fe04c78529ed9bd733dafd8ae26c8856f6197192c917ebd0c3a3e1ec6e45a90a",
+    ".agents/skills/factory-fullstack-developer/SKILL.md": "9382f61e05cbf3af4edb7be04aefe79550426aa6b9262e32914b00f3a619bbf5",
+    ".factory/prompts/code-reviewer.md": "75df4fdc03a16daa533a7af1da14f65b9d1855f219316f9542cecf0331b9984b",
+    ".agents/skills/factory-code-reviewer/SKILL.md": "9fb240b98ba1a505d75e4636fd3897d0f8009bf732a7f57a10ac96a5caaca0de",
+    ".factory/prompts/qa-engineer.md": "48b860d8c3edf7a7babe9cfe4ef579527dd57db29fb56cdf1517323d53930af8",
+    ".agents/skills/factory-qa-engineer/SKILL.md": "aa0247444ba3d66f45968edd0e5d92e868d228f78cb06e1d3ca0aa534c30b321",
+    ".factory/registry.json": "1c208e3cc772ab2ae130062dc5cdfa180db304752e769da5a0b9026191bfcf03"
+  },
+  "role_profile": "managed",
+  "project_profile_bound": true,
+  "source_revision": "88bea1042cc591e4bd365c9182172d26c575636e",
+  "pack_digest": "da0e0d20c560c7d682d798a283a7c1bba41e3e2c12a6b3a5e199669cbbc21e4b"
+}

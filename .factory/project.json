@@ -1,0 +1,9 @@
+{
+  "project": "ai-software-factory-f15-pilot",
+  "role_profile": "managed",
+  "factory_repository_url": "https://github.com/andrasiuk/ai-software-factory",
+  "repository_url": "https://github.com/andrasiuk/ai-software-factory-f15-pilot",
+  "linear_project_url": "https://linear.app/aliaksei-andrasiuk/project/factory-f15-live-pilot-311a926d1f6d",
+  "cloud_environment": null,
+  "status": "Managed scaffold for the synthetic F15 pilot"
+}
